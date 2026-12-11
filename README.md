@@ -16,7 +16,7 @@ In Drug Design, scientists often cut the Tail of a molecule to:
 - Improve Drug Properties
 - Make the drug fit better into the protein
 
-This tool shows all possible cuts in one go, so work becomes easy.
+This tool shows all possible cuts in one go, so work becomes easy .
 
 ## Example Output
 Input SMILES: `CC(=O)OC1=CC=CC=C1C(=O)O`
